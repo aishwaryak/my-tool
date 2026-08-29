@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Spaghetti Aglio e Olio",
+    "tags": [
+      "pasta",
+      "quick",
+      "vegetarian"
+    ],
+    "last_made": null
+  },
+  {
+    "name": "Chicken Stir Fry",
+    "tags": [
+      "quick",
+      "weeknight"
+    ],
+    "last_made": null
+  },
+  {
+    "name": "Tacos",
+    "tags": [
+      "mexican",
+      "weeknight"
+    ],
+    "last_made": "2026-08-29"
+  },
+  {
+    "name": "Butter Chicken",
+    "tags": [
+      "indian",
+      "comfort"
+    ],
+    "last_made": null
+  },
+  {
+    "name": "Vegetable Fried Rice",
+    "tags": [
+      "quick",
+      "vegetarian",
+      "leftovers"
+    ],
+    "last_made": null
+  },
+  {
+    "name": "Grilled Cheese + Tomato Soup",
+    "tags": [
+      "comfort",
+      "quick"
+    ],
+    "last_made": null
+  }
+]
